@@ -1,0 +1,1 @@
+Google Sans Flex (app/src/main/res/font/google_sans_flex.ttf): SIL Open Font License 1.1, Google. Include the licence text before any public release.
